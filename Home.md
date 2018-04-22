@@ -12,7 +12,7 @@ curl -X POST --data  '{"jsonrpc":"2.0","method":"net_version","params":[]}' http
 ```
 
 step 2. set network_id in `truffle.js`:
-``
+```
 module.exports = {
   // See <http://truffleframework.com/docs/advanced/configuration>
   // for more about customizing your Truffle configuration!
@@ -26,7 +26,6 @@ module.exports = {
 };
 ```
 
-delete `build/contracts` folder
-run 
-`truffle migrate`
+step 3. delete `build/contracts` folder
+step 4. run `truffle migrate --reset`
 
