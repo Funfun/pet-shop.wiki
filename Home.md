@@ -1,4 +1,7 @@
-# Error
+# Errors
+
+# Client-side errors
+
 
 > Contract has not been deployed to detected network (network/artifact mismatch)
 
@@ -27,5 +30,6 @@ module.exports = {
 ```
 
 step 3. delete `build/contracts` folder
+
 step 4. run `truffle migrate --reset`
 
